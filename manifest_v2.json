@@ -30,9 +30,9 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-redmi5-6-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-redmi5-6-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -61,9 +61,9 @@
       ]
     },
     "xmrw6": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-redmi5-6-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-redmi5-6-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -92,9 +92,9 @@
       ]
     },
     "xmb9p": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-pro-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-pro-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -123,9 +123,9 @@
       ]
     },
     "xmb10p": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-pro-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-pro-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -154,9 +154,9 @@
       ]
     },
     "xmb10": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-band10-11-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-band10-11-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -173,9 +173,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-band10-11-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-band10-11-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -192,9 +192,9 @@
       ]
     },
     "xmb11": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-band10-11-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-band10-11-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -211,9 +211,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-band10-11-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-band10-11-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -230,9 +230,9 @@
       ]
     },
     "xmb9": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-band9-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-band9-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -249,9 +249,9 @@
       ]
     },
     "xmws3": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-round-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-round-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -260,9 +260,9 @@
       ]
     },
     "xmws4": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-round-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-round-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -271,9 +271,9 @@
       ]
     },
     "xmws441": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-round-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-round-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -282,9 +282,9 @@
       ]
     },
     "xmws541": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-round-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-round-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -293,9 +293,9 @@
       ]
     },
     "xmws5": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-round-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-round-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -304,9 +304,9 @@
       ]
     },
     "xmws4xring": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-round-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-round-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
@@ -315,9 +315,9 @@
       ]
     },
     "xmrw5xring": {
-      "version": "0.10.11",
-      "file_name": "downloads/sword-master-redmi5-6-0.10.11.rpk",
-      "versionCode": 36,
+      "version": "0.10.15",
+      "file_name": "downloads/sword-master-redmi5-6-0.10.15.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "0.10.11",
